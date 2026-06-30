@@ -1,0 +1,5 @@
+# Changelog
+
+## v1.0.0
+- 30 automation scripts
+- Zero external dependencies
